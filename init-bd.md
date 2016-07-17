@@ -1,1 +1,0 @@
-Bien vouloir lire le Issues initialisation de la bd pour la procédure à suivre tout au long de ce millestone. le tag pour tous les commentaire en référence à cette étape est **#init-bd** prière de l'utiliser pour tous les commentaires relatifs à cette étape. #init-bd
